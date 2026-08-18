@@ -1,15 +1,18 @@
 {
   "expo": {
-    "name": "expo-samples",
-    "slug": "expo-samples",
+    "name": "MyIAM Expo Sample",
+    "slug": "myiam-expo-sample",
+    "scheme": "myiamsample",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "io.myiam.expo.sample",
       "supportsTablet": true
     },
     "android": {
+      "package": "io.myiam.expo.sample",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
